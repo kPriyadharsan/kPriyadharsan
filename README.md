@@ -1,103 +1,117 @@
-<h1 align="center">👋 Hi, I'm <a href="https://github.com/kpriyadharsan">Priyadharsan K</a></h1>
+<div align="center">
 
-<h3 align="center">MERN Developer | AI Enthusiast | DSA Specialist | ECE Student</h3>
+# Priyadharsan K.
 
-<p align="center">
-  Passionate about architecting <strong>robust full-stack solutions</strong> that harmonize artificial intelligence with seamless user experiences.<br>
-  I’m driven by the vision of <strong>Innovation Through Code</strong> — building human-centric software that solves real-world challenges through logic and creativity.
-</p>
+**AI & Full-Stack Developer** · B.E. Electronics and Communication Engineering (2027)
 
----
+*I build practical web applications and integrate AI to solve real-world problems.*
 
-<h2 align="center">🌱 About Me</h2>
+[![GitHub](https://img.shields.io/badge/GitHub-kPriyadharsan-181717?style=flat-square&logo=github)](https://github.com/kPriyadharsan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-kpriyadharsan-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/kpriyadharsan)
 
-<p align="center">
-  I'm a software engineer who specializes in the <strong>MERN stack</strong> and deep-dives into <strong>Data Structures and Algorithms</strong> using Java.<br><br>
-  My journey is defined by a relentless pursuit of efficiency — from mastering complex algorithms to integrating <strong>AI-driven features</strong> into web ecosystems.<br>
-  Projects like <strong>SpeechXO</strong> and <strong>Jerry</strong> reflect my focus: designing systems that aren't just functional, but truly intelligent.
-</p>
+</div>
 
 ---
 
-<h2 align="center">⚙️ Core Tech Stack</h2>
+## About Me
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-</p>
+I am an **AI & Full-Stack Developer** pursuing a **B.E. in Electronics and Communication Engineering** (graduating in **2027**). My work focuses on designing full-stack web applications with clean backend architecture and integrating modern AI capabilities—including LLMs, RAG pipelines, and tool-enabled workflows—into practical, user-focused software.
+
+- Build end-to-end web systems using the MERN stack, REST APIs, real-time WebSockets, and relational/NoSQL databases.
+- Develop and experiment locally with LLM-powered applications, Retrieval-Augmented Generation (RAG), Model Context Protocol (MCP), and Gemini API integrations.
+- Practice structured problem-solving in Java alongside building reliable, maintainable software.
 
 ---
 
-<h2 align="center">🧩 Frameworks & Libraries</h2>
+## Technical Skills
 
-<p align="center">
-  <img src="https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=%2361DAFB"/>
-  <img src="https://img.shields.io/badge/Express.js-404d59?style=for-the-badge&logo=express&logoColor=%2361DAFB"/>
-  <img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socket.io&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,js,py,html,css,react,tailwind,nodejs,express,mongodb,mysql,git,github,vercel,postman,vscode" alt="Core Technology Icons" />
 </p>
+
+### Programming Languages
+Java · JavaScript · Python · SQL
+
+### Frontend Development
+HTML5 · CSS3 · React.js · Tailwind CSS
+
+### Backend Development
+Node.js · Express.js · REST API Development · Authentication & Authorization · Socket.IO
+
+### Databases
+MongoDB · MySQL
+
+### AI, Machine Learning & LLM Engineering
+Machine Learning (ML) · Deep Learning (DL) · Large Language Models (LLMs) · Retrieval-Augmented Generation (RAG) · Model Context Protocol (MCP) · Prompt Engineering · Gemini API Integration · AI-powered Application Development
+
+### Tools & Platforms
+Git · GitHub · Vercel · Render · Postman · VS Code
 
 ---
 
-<h2 align="center">☁️ Databases & Deployment</h2>
+## Selected Projects
 
-<p align="center">
-  <img src="https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Render-00979D?style=for-the-badge&logo=render&logoColor=white"/>
-</p>
+### Jerry AI
+An AI-powered learning and task-tracking platform.
+- Tracks daily progress across DSA, aptitude, and English using a weighted 100-point scoring model, streak tracking, and 7-day pattern insights.
+- Integrates Gemini-powered contextual mentoring with API key rotation, priority queuing, and rate-limit circuit handling.
+- **Tech Stack:** React.js, Tailwind CSS, Zustand, Recharts, Node.js, Express.js, MongoDB, JWT, Gemini API
+- **Links:** [Repository](https://github.com/kPriyadharsan/jerry)
+
+### Xo-Quiz
+A real-time multiplayer quiz application built with the MERN stack and Socket.IO.
+- Implements separate admin and participant authentication flows, live quiz state synchronization over Socket.IO rooms, and structured attempt and submission tracking.
+- **Tech Stack:** MongoDB, Express.js, React.js, Node.js, Socket.IO, Tailwind CSS, JWT
+- **Links:** [Repository](https://github.com/kPriyadharsan/Xo-Quiz)
+
+### ODD WAR
+A multiplayer browser game with real-time gameplay and player interaction.
+- Designed for 2–4 player matches with a server-authoritative tick-based game loop, room matchmaking, Zod-validated socket events, and optional Redis pub/sub scaling.
+- **Tech Stack:** React.js, Tailwind CSS, GSAP, Framer Motion, Node.js, Express.js, Socket.IO, Redis, MongoDB, JWT, Google OAuth
+- **Links:** [Repository](https://github.com/kPriyadharsan/Odd-War-Shooting-Game)
+
+### BROWCODZ
+A menswear e-commerce and point-of-sale (POS) billing management platform.
+- **Status:** Private / local project (no public repository URL)
 
 ---
 
-<h2 align="center">💻 Tools & Environments</h2>
+## Current Focus
 
-<p align="center">
-  <img src="https://img.shields.io/badge/VS%20Code-0078d7?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</p>
+- **Full-Stack Web Engineering:** Building modular MERN applications with real-time communication, role-based access control, and clean API design.
+- **AI & LLM Engineering:** Developing practical AI-powered applications locally using LLMs, Retrieval-Augmented Generation (RAG), Model Context Protocol (MCP), prompt engineering, and the Gemini API.
+- **Core Foundations:** Strengthening Data Structures and Algorithms in Java and backend system reliability.
 
 ---
 
-<h2 align="center">📊 GitHub Pulse</h2>
+## GitHub Activity
 
-<p align="center">
-  <a href="https://github.com/kpriyadharsan">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=kpriyadharsan&theme=tokyonight&hide_border=true&cache_seconds=1800" height="165"/>
+<div align="center">
+  <a href="https://github.com/kPriyadharsan">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kPriyadharsan&theme=github_dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kPriyadharsan&theme=transparent" />
+      <img alt="Priyadharsan K. GitHub Profile Summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kPriyadharsan&theme=transparent" />
+    </picture>
   </a>
-</p>
+</div>
+
+<br />
+
+<div align="center">
+  <a href="https://github.com/kPriyadharsan">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=kPriyadharsan&theme=github-dark&hide_border=true" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=kPriyadharsan&theme=default&hide_border=true" />
+      <img alt="Priyadharsan K. GitHub Contribution Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=kPriyadharsan&theme=default&hide_border=true" />
+    </picture>
+  </a>
+</div>
 
 ---
 
-<h2 align="center">🌐 SEO & Discoverability</h2>
-<p align="center">
-  As a developer, <strong>Priyadharsan</strong> is dedicated to crafting high-performance digital ecosystems. Known as a <strong>Priyadharsan MERN Stack Developer</strong>, I bring modern aesthetic and logic to Full stack engineering. My journey is documented through various <strong>Priyadharsan AI Projects</strong> and this <strong>Priyadharsan Portfolio</strong>, demonstrating a commitment to solving the unsolvable.
-</p>
+## Connect With Me
 
----
-
-<h2 align="center">🤝 Connect With Me</h2>
-
-<p align="center">
-  <a href="https://linkedin.com/in/kpriyadharsan"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="52"/></a>
-  &nbsp;&nbsp;
-  <a href="https://www.instagram.com/endlessxo_"><img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Instagram.svg" width="52" /></a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/kpriyadharsan"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="52"/></a>
-</p>
-
----
-
-<p align="center">
-  <font size="4"><strong>“Turning complex logic into elegant experiences.”</strong></font><br>
-  🚀 <i>Priyadharsan K | Engineering the Future with AI & MERN</i>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kpriyadharsan&color=blueviolet&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
-</p>
+- **LinkedIn:** [linkedin.com/in/kpriyadharsan](https://linkedin.com/in/kpriyadharsan)
+- **GitHub:** [github.com/kPriyadharsan](https://github.com/kPriyadharsan)
+- **Instagram:** [@endlessxo_](https://www.instagram.com/endlessxo_)
