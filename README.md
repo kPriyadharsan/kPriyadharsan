@@ -18,7 +18,7 @@
 I am an **AI & Full-Stack Developer** pursuing a **B.E. in Electronics and Communication Engineering** (graduating in **2027**). My work focuses on designing full-stack web applications with clean backend architecture and integrating modern AI capabilities—including LLMs, RAG pipelines, and tool-enabled workflows—into practical, user-focused software.
 
 - Build end-to-end web systems using the MERN stack, REST APIs, real-time WebSockets, and relational/NoSQL databases.
-- Develop and experiment locally with LLM-powered applications, Retrieval-Augmented Generation (RAG), Model Context Protocol (MCP), and Gemini API integrations.
+- Develop and experiment locally with LLM-powered applications, AI agent fundamentals, CrewAI workflows, Retrieval-Augmented Generation (RAG), Model Context Protocol (MCP), and Gemini API integrations.
 - Practice structured problem-solving in Java alongside building reliable, maintainable software.
 
 ---
@@ -42,7 +42,7 @@ Node.js · Express.js · REST API Development · Authentication & Authorization 
 MongoDB · MySQL
 
 ### AI, Machine Learning & LLM Engineering
-Machine Learning (ML) · Deep Learning (DL) · Large Language Models (LLMs) · Retrieval-Augmented Generation (RAG) · Model Context Protocol (MCP) · Prompt Engineering · Gemini API Integration · AI-powered Application Development
+Machine Learning (ML) · Deep Learning (DL) · Large Language Models (LLMs) · Retrieval-Augmented Generation (RAG) · Model Context Protocol (MCP) · CrewAI · AI Agent Fundamentals · Prompt Engineering · Gemini API Integration · AI-powered Application Development
 
 ### Tools & Platforms
 Git · GitHub · Vercel · Render · Postman · VS Code
@@ -79,7 +79,7 @@ A menswear e-commerce and point-of-sale (POS) billing management platform.
 ## Current Focus
 
 - **Full-Stack Web Engineering:** Building modular MERN applications with real-time communication, role-based access control, and clean API design.
-- **AI & LLM Engineering:** Developing practical AI-powered applications locally using LLMs, Retrieval-Augmented Generation (RAG), Model Context Protocol (MCP), prompt engineering, and the Gemini API.
+- **AI & LLM Engineering:** Developing practical AI-powered applications locally using LLMs, Retrieval-Augmented Generation (RAG), Model Context Protocol (MCP), CrewAI, foundational AI agent workflows, prompt engineering, and the Gemini API.
 - **Core Foundations:** Strengthening Data Structures and Algorithms in Java and backend system reliability.
 
 ---
